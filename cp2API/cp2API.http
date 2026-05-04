@@ -1,0 +1,11 @@
+@cp2API_HostAddress = http://localhost:5115
+
+GET {{cp2API_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{cp2API_HostAddress}}/todos/1
+Accept: application/json
+
+###
